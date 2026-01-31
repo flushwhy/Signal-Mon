@@ -1,0 +1,36 @@
+# --- OS Metadata ---
+.DS_Store
+Thumbs.db
+
+# --- Odin & Build Artifacts ---
+*.exe
+*.bin
+*.pdb
+*.obj
+*.out
+# If you name your build folder 'build' or 'bin'
+bin/
+build/
+
+# --- Audio & Media Files ---
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.mid
+
+# --- Archives & Compression ---
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+Signal-Release/*
+
+# --- Graphics & Fonts (Optional) ---
+# Only uncomment if you want to keep assets out of git
+# *.ttf
+# *.png
+# *.fs
